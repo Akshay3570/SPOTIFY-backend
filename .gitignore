@@ -1,0 +1,10 @@
+.env
+Backend/.env
+Frontend/.env
+node_modules/
+Backend/node_modules/
+Frontend/node_modules/
+dist/
+Frontend/dist/
+.npm-cache/
+Frontend/.npm-cache/
